@@ -1,0 +1,388 @@
+@media (max-width:4096px){
+   
+   .imagem{
+    position: fixed;
+    z-index: 1;
+    top: 50%;
+    left: 57%;
+    border-radius: 50px;
+   }
+   body{
+    background-image: url(../imagem/wall1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:3219px;
+   }
+   h1{
+    color: white;
+    text-transform: uppercase;
+   }
+   .s1div2{
+    margin-left: 12px;
+   
+   }
+   .s1div1{
+   
+   padding-left: 110px;
+   font-size: 80px;
+   }
+   input{
+    border: 6px solid #384650 ;
+    height: 32px;
+   }
+   .text1{
+    height: 90px;
+    margin-left: 5%;
+    width: 176px;
+    margin-left: 4px;
+   }
+   .senha{
+    width: 185px;
+    height: 49px;
+    margin-top: 12px;
+   }
+   a{
+    text-decoration: none;
+    padding-left: 53px;
+    
+    color: white;
+   }
+   .s1div1 h3{
+    color: #0d9cd4fd;
+    background-color: #d4a90d;
+    padding-left: 270px;
+   }
+   .s1div2{
+      padding-left: 100px;
+   }
+   .ss1div1{
+      font-size: 45px;
+      padding-top: 32px;
+      line-height: 41px;
+      
+   }
+  .ss1 .outracoisa{
+   font-size: 66px;
+   margin-left: 500px;
+  }
+  .a{
+   background-color: orange;
+   padding: 10px;
+   border-radius: 12px;
+   text-transform: uppercase;
+   color: white;
+   border-color:orange ;
+   font-size: 50px;
+   
+  }
+   .ss1div1 img{
+      border-radius: 23px;
+      height: 706px;
+   }
+   .j2{
+      height: 407px;
+      font-size: 41px;
+      
+   }
+   .j2 h5{
+      
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   }
+  
+   .j{
+      height: 407px;
+      margin-top: 12px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      line-height: 39px;
+   }
+   .ss1{
+     margin-top: 12px;
+      
+   }
+   .seila{
+      padding-top: 32px;
+      line-height: 12px;
+   }
+   .fds{
+      font-size: 56px;
+   }
+   .ss2div1{
+      padding-top: 22px;
+      display: flex;
+   }
+   .imagem2{
+      border-radius: 23px;
+      margin-top: 0;
+   }
+   .principal img{
+      margin-top: 23px;
+   }
+   .ss2{
+      margin-top: 12px;
+      
+   }
+   .b{
+      background-color: orange;
+     padding: 24px;
+      border-radius: 12px;
+      margin-top: 12px;
+      font-size: 43px;
+      color: white;
+      text-transform: uppercase;
+   }
+   .ss3{
+      margin-top: 34px;
+   }
+   .principal img{
+      border-radius: 34px;
+      border: 12px solid rgba(255, 255, 255, 0);
+   }
+   .diferente{
+      height: 538px;
+   }
+   .imagem3{
+      height: 538px;
+   }
+   .a{
+      
+      margin-top: 34px;
+   }
+   form{
+      background-color: #384650;
+      border:12px solid #384650;
+      height: 340px;
+      margin-left: 700px;
+      padding-left: 30px;
+      margin-bottom: 32px;
+   }
+   .ok{
+      margin-left: 850px;
+     padding-bottom: 12px;
+     font-size: 40px;
+     flex-direction: row;
+   }
+   .outracoisa{
+      padding-right: 1000px;
+      font-size: 30px;
+   }
+   .outracoisa2{
+      font-size: 30px;
+   }
+   .s2 p{
+      margin-left: 0;
+   }
+   
+}
+/*tablet*/
+@media (max-width:768px) {
+   
+    
+}
+/*celular*/
+@media(max-width:576px){
+   
+    form{
+       justify-content: center;
+       padding-left: 30px;
+       margin-top: 12px;
+       margin-left: 0;
+    }
+       
+    .s1div1 h3{
+    color: #0d9cd4fd;
+    background-color: #d4a90d;
+    padding-left: 12px;
+    }
+    
+   .j2{
+      height: 32px;
+      display: flex;
+      padding-top: 192px;
+   }
+   .ss1div1{
+      font-size: 15px;
+      
+      height: 3px;
+   }
+  
+   .b{
+    padding: 10px;
+   background-color: orange;
+  
+   border-radius: 12px;
+   text-transform: uppercase;
+   color: white;
+   border-color:orange ;
+   font-size: 50px;
+
+   }
+    
+    
+    .j{
+      font-size: 47px;
+      line-height: 12px;
+      
+    }
+   h5{
+    font-size: 17px;   
+    text-align: center;
+  }
+  .seila{
+   padding-top: 22px;
+  }
+  .ss2{
+   margin-top: 820px;
+   
+  }
+  .imagem2{
+   height: 706px;
+   border-radius: 35px;
+  
+   margin-top: 85px;
+   width: 100%;
+   height: auto;
+   width: 100%;
+  height: auto;
+ 
+
+  }
+   .ss2div1{
+      padding-top: 22px;
+      border: 12px solid rgba(255, 255, 255, 0);
+    
+   }
+   .j2{
+      
+     
+      padding-top: 42px;
+      flex-direction: row;
+     
+      
+      max-width: 180px;
+     
+      padding: 0.4px;
+      height: auto;
+      
+      border-radius: 2px;
+      box-sizing: border-box;
+      position: absolute;
+   }
+   .j2 h5{
+      padding: 2.8px;
+      font-size:9.1px ;
+     
+   }
+   .ss3{
+      margin-top: 34px;
+   }
+   .principal img{
+      margin-top: 23px;
+      border: 12px solid rgba(255, 255, 255, 0);
+      border-radius: 74px;
+   }
+   .diferente{
+      height: 142px;
+      margin-left:12px ;
+   }
+   .hj{
+      height: 148px;
+   }
+   .imagem3{
+      height: 142px;
+      margin-left: 23px;
+   }
+   .principal p{
+      font-size: 12px;
+      line-height: 22px;
+   }
+   .ss3 h3{
+      font-size: 23px;
+      margin-top: 12px;
+      margin-bottom: 12px;
+   }
+   .ss1{
+      height: 680px;
+      
+   }
+   .j h5{
+      padding: 2.8px;
+      font-size: 9.1px;
+     
+       display: inline-block;
+   }
+   .a{
+      margin-top: 12px;
+      margin-left: 0;
+      text-transform: uppercase;
+      width: 400px;
+     font-size: 40px;
+     padding-right: 50px;
+     margin-right: 100%;
+   }
+   .seila{
+      padding-top: 32px;
+      line-height: 42px;
+   }
+   .s1{
+      margin-bottom: 32px;
+      margin-left: 140px;
+   }
+   .menu1{
+      display: block;
+   }
+   .menu2{
+      display: none;
+   }
+   #mostrar{
+      display: none;
+   }
+   #mostrar:target{
+      display: block;
+   }
+    body:has(#mostrar:target)  .menu1 {
+        display: none; 
+    }
+     body:has(#mostrar:target) .menu2 {
+        display: block; 
+     }
+   .menu2{
+     font-size: 45px;
+   }
+   .s1div2{
+      margin: 0;
+      padding:3px;
+   }
+   .s2{
+      margin-top: 0;
+      height: 590px;
+   }
+   .ok{
+      padding-bottom: 20px;
+      margin-left: 5px;
+      font-size: 30px;
+   }
+   body{
+   background-image: url(../imagem/wall1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:4799px;
+   }
+   .ss1 .outracoisa{
+   font-size: 66px;
+   margin-left: 120px;
+   margin-top: 0;
+   padding-top: 590px;
+  }
+  .ss1 .outracoisa2{
+   font-size: 66px;
+   margin-left: 0px;
+   margin-top: 0;
+   padding-top: 10px;
+  }
+  .ss2{
+   padding-top: 390px;
+  }
+  .s2 .ospoha{
+   margin-left: 170px;
+  }
+}

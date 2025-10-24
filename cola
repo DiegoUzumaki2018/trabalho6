@@ -1,0 +1,115 @@
+TAGS DO HTML 
+<HTML>->começa um programa em html
+
+</HTML>->termina o pragrama em html 
+<head>->começa a cabeça do programa
+    (configurações)
+</head>->termina as configurações
+<body>->começa o corpo do site
+</body>->termina o corpo do site
+<p>->começa um paragrafo
+</p>->termina um paragrafo
+<style>->começa a estilização do site(efeitos visuais)
+</style>->termina os efeitos visuais
+<h1>->começa com o texto de importancia
+</h1>->termina o texto de importrancia
+<h6>->começa um texto de importancia 6
+</h6>->termina um texto de importancia 6
+<img>->coloca uma imagem no site
+<link rel="stylesheet" href="css/style.css">->Conecta o html com arquivos de estabilização
+<form> ->começa um formulário
+</form>->Termina um formulário
+<input>->Cria um campo para o usuário poder interagir
+<placeholder>Cria um texto dentro da Formulario
+<select>->começa um campo de multipla escolha
+</select>->termina um campo de multipla escolha
+<option>->começa um opção dentro do select
+</option>->termina uma opção dentro do select
+<textarea>->começa um campo grande para textos
+</textarea>->termina um campo grande para textos
+<label>->fim da indica um texto  para se conectar
+</label>->fim da indicação um texto para se conectar
+<header>->semelhante a uma div porem usava no inicio
+<main>->semelhante a uma div prem usada no meio
+<footer>->semelhante a uma div porem usada no fim
+<select>->semelhante a uma div porem usada em um grupo grande
+<nav>->indica a navegação principal do site
+<ul>->unorded list (lista não ordenada)
+<ol>->orded list (list ordenada)
+<li>->list item -> item dentro de uma lista
+<a> -> coloca uma ancora de conexão entre paginas
+<a href="#contato"> -> coloca uma target de conexao na mesma pagina
+<video></video> -> coloca um video no site
+<!--Comentario aqui>
+
+--------------------------
+sub comando do html(parametros ou atributos)
+src=""-> permite escolher a imagem dentro do IMG 
+href=""->permite uma referencia com arquivo externo
+class=""->Cria um 'apelido'que classifica o elemento
+id=""->Cria um "apelido" que idenifica o elemento
+controls ->adiciona controles de video no video
+type=”text”-permite ao input aceitar textos
+type=”number”-permite ao input aceitar tsomente numeros
+type=”checkbox”-permite ao input transformar em um quadrado
+type=”radio”-permite ao input se transformar em um circulo
+type=”submit”->execulta o form enviando as informações para outra linguagem
+placeholder=”dica aqui”->coloca uma dica para o usuário
+value=”Texto aqui”->pre preenche um input
+readonly->faz o input ser somente leitura(bloqueia mudanças)
+for=”” ->faz com que o label se conecte a um id
+type="data"->permite ao input transformar em uma data
+required=permite que o input se obrigado a preencher
+--------------------------
+Comandos de CSS
+
+comando{
+   color:red;->muda a cor do texto
+   font-size:30px;->muda o tamanho do texto
+   font-weight:900;->aplica negrito no texto
+   font-family:sans;->muda a fonte do texto
+    background-color:red;->muda a cor de fundo
+    width:800 ou 50%;->largura
+    height:500;->Altura
+    padding-top:50 px -> afasta o elemento em cima(dentro)
+    padding-botton:50px ->afasta o elemento em abaixo(dentro)
+    padding-left:50 px->afasta o elemento na esquerda(dentro)
+    padding-rigth:50 px->afasta o elemento na direita(dentro)
+    margin-top:50px->afasta o elementoem cima(fora)
+    margin-botton:50px->afasta o elemento em baixo(fora)
+    margin-left:50px->afasta o elemento na esquerda(fora)
+    margin-rigth:50px->afasta o elementona direta(fora)
+    margin:50 px;afasta o elementos em todos os lados(fora)
+    border:5 px solid blue; ->espessura tipo cor
+    backgrond-color:red;->muda a cor de fundo
+    background:linear grandient ->conbinação de cores(cssgradient)
+    background-imagem:url(../imagem/nomeDaImagem.jpg)->imagem de fundo
+    background-size:cover -> estica a imagem até o fim da tela 
+    background-repeat:no-repeat -> para não repetir o background
+    text-align -> center->centraliza;
+    text-align -> left->move o texto para esquerda;
+    text-align -> right->move para a direita;
+    box-sizing:bordex-box;->faz com que o calculo do programa seja feito para dentro do
+    elemento quando aplicado bordas ou padding
+    text-align:justify->distribui o texto uniforme na tela;
+    box-sizing:border-box;->faz com que o calculo do programa seja feito para dentro do elemento quando aplicamos bordas ou padding
+    display:inline-block;faz com que os elementos fiquem em linha (usado junto do li)
+    text-transform:uppercase;->transforma o texto em maiusculo
+    text-decorantion:none;->retirei o underline das ancoras
+    scrooll-behavior:smooth;-> Torna o movimento do scroll mais suave
+    transform:scale(1.2); -> amplia o elemento em 20%
+    transition: 0.3s ease-in-out; ->reduz a velocidade de transição do elemento
+    display:inline-block; ->faz com que os elementos fiquem em linha
+    box-sizing:border-box; ->
+    /*comentario aqui */
+}
+Sub comando do css{
+    #sessao:target -> aplica um efeito no elemento quando o mesmo for alvo de uma ação
+    .a:hover -> aplica o efeito ao passar o mouse
+}
+Sub comandos do css(pseudoclasse)
+.ze:hover->aplica o efeito quando passar o mouse por cima
+.ze:active->aplica o efeito quando clicar e segurar no elemento
+.ze:target->aplica o efeito quando clicado e gerado um id
+
+
